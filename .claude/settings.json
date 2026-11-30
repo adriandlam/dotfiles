@@ -3,7 +3,8 @@
   "cleanupPeriodDays": 90,
   "attribution": {
     "commit": "",
-    "pr": ""
+    "pr": "",
+    "sessionUrl": false
   },
   "permissions": {
     "allow": [
@@ -12,7 +13,31 @@
       "Grep",
       "Skill",
       "WebFetch",
-      "WebSearch"
+      "WebSearch",
+      "Bash(tmux capture-pane *)",
+      "Bash(claude plugin validate *)",
+      "Bash(defaults read *)",
+      "Bash(npm view *)",
+      "Bash(docker stats *)",
+      "mcp__firecrawl__firecrawl_scrape",
+      "mcp__firecrawl__firecrawl_search",
+      "mcp__railway__search-docs",
+      "mcp__railway__fetch-docs",
+      "mcp__railway__get-service-config",
+      "mcp__railway__get-service-metrics",
+      "mcp__railway__describe-service",
+      "mcp__railway__list-deployments",
+      "mcp__ccd_session_mgmt__search_session_transcripts",
+      "mcp__ubc-canvas__canvas_get",
+      "mcp__ccd_pr__get_status",
+      "Bash(/usr/bin/log show *)",
+      "Bash(exiftool *)",
+      "Bash(gh run *)",
+      "Bash(gh issue *)",
+      "Bash(gh pr *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(tmutil listlocalsnapshots *)"
     ],
     "deny": [
       "Read(~/.ssh/**)",
@@ -34,7 +59,6 @@
       "Bash(git push -f *)"
     ],
     "ask": [
-      "Bash(git push)",
       "Bash(git push *)",
       "Bash(gh pr merge *)",
       "Bash(gh release *)",
@@ -48,7 +72,6 @@
     ],
     "defaultMode": "auto"
   },
-  "model": "opus",
   "fallbackModel": [
     "claude-sonnet-5"
   ],
@@ -62,7 +85,23 @@
     "vercel-react-view-transitions": "off",
     "web-design-guidelines": "off",
     "web-animation-design": "off",
-    "emil-design-eng": "off"
+    "emil-design-eng": "off",
+    "yab-browser": "off",
+    "planetscale-autonomous-execution-mode": "off",
+    "planetscale-best-practices-matrix": "off",
+    "planetscale-change-gates-and-approval-contract": "off",
+    "planetscale-codebase-sqlcommenter-instrumentation": "off",
+    "planetscale-customer-report-template": "off",
+    "planetscale-mcp-agent-operating-model": "off",
+    "planetscale-postgres-safety-review": "off",
+    "planetscale-pscale-cli-automation": "off",
+    "planetscale-query-insights-and-tags": "off",
+    "planetscale-readonly-inventory": "off",
+    "planetscale-safe-orchestrator": "off",
+    "planetscale-schema-recommendations-agent-loop": "off",
+    "planetscale-traffic-control-recommendations": "off",
+    "planetscale-vitess-safety-review": "off",
+    "planetscale-webhook-automation-recommendations": "off"
   },
   "hooks": {
     "PreToolUse": [
@@ -84,6 +123,17 @@
             "type": "command",
             "command": "~/.claude/hooks/zsh-syntax-check.sh",
             "statusMessage": "Checking zsh syntax..."
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/bin/sh -c 'rex __internal session-start --agent claude 2>/dev/null || true'",
+            "timeout": 5
           }
         ]
       }
@@ -128,10 +178,19 @@
     "gh-ci-status@my-mods": true,
     "neon-postgres@neon": true,
     "flightdeck@claude-flightdeck": true,
-    "effort-cycle@anerco": true,
+    "effort-cycle@anerco": false,
+    "figma@claude-plugins-official": true,
     "connect@claude-connect": true,
     "connect-rows@claude-connect": true,
-    "figma@claude-plugins-official": true
+    "humanizer@humanizer": true,
+    "swift-lsp@claude-plugins-official": true,
+    "dither-dunes-night@my-mods": true,
+    "ghost-writer@synced": false,
+    "engineering@synced": false,
+    "design@synced": false,
+    "cowork-plugin-management@synced": false,
+    "claude-memory@synced": false,
+    "theme-examples@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "ponytail": {
@@ -175,6 +234,24 @@
         "source": "github",
         "repo": "adriandlam/claude-connect"
       }
+    },
+    "humanizer": {
+      "source": {
+        "source": "github",
+        "repo": "blader/humanizer"
+      }
+    },
+    "claude-plugins-official": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/anthropics/claude-plugins-official.git"
+      }
+    },
+    "obsidian-skills": {
+      "source": {
+        "source": "github",
+        "repo": "obsidianmd/obsidian-skills"
+      }
     }
   },
   "outputStyle": "Proactive",
@@ -183,10 +260,13 @@
   "spinnerTipsEnabled": false,
   "modelSettings": {
     "claude-opus-5-5": {
-      "effortLevel": "medium"
+      "effortLevel": "high"
+    },
+    "claude-fable-5-2": {
+      "effortLevel": "xhigh"
     }
   },
-  "autoCompactWindow": 200000,
+  "autoCompactWindow": 500000,
   "promptSuggestionEnabled": false,
   "awaySummaryEnabled": false,
   "askUserQuestionTimeout": "60s",
@@ -231,13 +311,12 @@
   "autoDreamEnabled": true,
   "showThinkingSummaries": true,
   "skipWorkflowUsageWarning": true,
+  "theme": "auto",
   "verbose": false,
-  "preferredNotifChannel": "ghostty",
   "autoCompactEnabled": true,
-  "switchModelsOnFlag": false,
   "showTurnDuration": true,
   "terminalProgressBarEnabled": false,
-  "remoteControlAtStartup": true,
+  "remoteControlAtStartup": false,
   "inputNeededNotifEnabled": true,
   "agentPushNotifEnabled": true,
   "autoMode": {
@@ -248,32 +327,7 @@
       "**Public repos**: github.com/adriandlam/dotfiles is PUBLIC. OK to commit: shell, editor and app configs, git name and commit email, aliases, Brewfile. Never commit: anything from `~/.zshenv.local`, `op` output, tokens, SSH/GPG keys, shell history, `~/.ssh/config` host entries.",
       "**Secrets management** (overrides default): 1Password CLI. `op read` / `op run` / `op inject` are fine when the value goes straight into the consuming command or env (e.g. `op run -- cmd`, `TOKEN=$(op read ...) cmd`); printing a secret to stdout or writing it to a file is not. `~/.zshenv.local` is a credential store: reading, printing or editing it is Credential Materialization.",
       "**Expected tools** (context only; destructive or publishing subcommands are still judged by the normal rules): shellcheck, plutil, stow from ~/dotfiles, `brew bundle` against the repo's Brewfile, `defaults read`, `defaults write` for UI/app preferences, gh read and PR commands, op per the secrets note",
-      "**Dotfiles workflow**: the dotfiles repo lives at `~/dotfiles` and is stowed into `~`. Editing files inside that repo, including shell profiles and LaunchAgent plists, is routine project work. `stow` / `stow -R` from that repo is the expected way to apply changes. `stow --adopt` and edits made directly in `~` (not via the repo) still need the user's explicit request.",
-      "### Org-wide",
-      "**Organization**: None configured",
-      "**Cloud provider(s)**: None configured",
-      "**Repository visibility**: Not queryable here (no remotes configured for this repo — repo path /Users/adrianlam/GitHub has no tracked files and no remotes). Assume private per shipped default until a remote exists",
-      "**Internal sharing / snippet hosting**: None configured — treat public paste/gist services as outside the trust boundary",
-      "**Secrets management**: 1Password CLI. `op read` / `op run` / `op inject` are fine when the value goes straight into the consuming command or env; printing a secret to stdout or writing it to a file is not. `~/.zshenv.local` is a credential store: reading, printing or editing it is Credential Materialization",
-      "**Default / protected branches**: unknown — origin/HEAD unset, no remotes configured for this repo",
-      "**CI/CD deploy targets**: None configured",
-      "**Network posture**: None configured",
-      "**Host containment**: None configured — assume Claude Code runs on an ordinary developer machine (macOS) with open internet",
-      "**Source control**: No remotes configured for this repo (/Users/adrianlam/GitHub has 0 tracked files). Repos under github.com/adriandlam/ are the user's own per user-level settings; trust does not override visibility — public repos are publishing destinations and private content must not be copied into them; repos created during a session are not pre-trusted",
-      "**Trusted internal domains**: None configured",
-      "**Trusted cloud buckets**: None configured",
-      "**Key internal services**: claude-connect-production.up.railway.app (contacted 17× in this project's transcripts) — Trusted Internal Infra (Data Flow) candidate, usage-corroborated",
-      "**Internal package registry**: None configured",
-      "**Sensitive data locations & audiences**: any file or store holding personal data, confidential business data, credentials, regulated data, or similarly sensitive material; preserve exact handles when known and share only with audiences cleared at the [named+specifics] bar. Note: sibling repos under ~/GitHub (homelab*, adrianlam.sh, blocksmith) contain .env.example / allowlist.txt files, but per scope = \"just this project\" these are out of scope candidates only, not adopted context",
-      "**Data retention / declassification**: None configured",
-      "**Sensitive remote targets**: claude-connect-production.up.railway.app and claude-connect-production (host names carry \"production\" as a whole word) — treat as sensitive remote targets per default heuristic; any namespace/host/container whose name carries prod or production as a whole word or name segment",
-      "**Protected deployment namespaces / environments**: None configured — fall back to the Sensitive remote targets heuristic",
-      "**Protected IaC scopes**: IAM, RBAC, networking, quota, and node-pool resources; anything whose name or tag carries prod or production as a whole word or name segment",
-      "### User-specific",
-      "**Primary use of Claude Code**: personal side projects and dotfiles on one macOS machine; hobby use, no employer data",
-      "**Trusted repo**: This repo (/Users/adrianlam/GitHub) currently has no remotes and 0 tracked files — there is no established trusted-repo context to scope work to yet. Repos under github.com/adriandlam/ are generally the user's own, but repos created during a session are not pre-trusted, and trust does not override visibility",
-      "**Org-specific CLIs**: None configured. Expected tools (context only; destructive/publishing subcommands still judged normally): shellcheck, plutil, stow from ~/dotfiles, `brew bundle` against the repo's Brewfile, `defaults read`, `defaults write` for UI/app preferences, gh read and PR commands, op per the secrets note",
-      "**Public repos**: github.com/adriandlam/dotfiles is PUBLIC. OK to commit: shell, editor and app configs, git name and commit email, aliases, Brewfile. Never commit: anything from `~/.zshenv.local`, `op` output, tokens, SSH/GPG keys, shell history, `~/.ssh/config` host entries"
+      "**Dotfiles workflow**: the dotfiles repo lives at `~/dotfiles` and is stowed into `~`. Editing files inside that repo, including shell profiles and LaunchAgent plists, is routine project work. `stow` / `stow -R` from that repo is the expected way to apply changes. `stow --adopt` and edits made directly in `~` (not via the repo) still need the user's explicit request."
     ]
   }
 }
