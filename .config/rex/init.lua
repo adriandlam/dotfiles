@@ -19,3 +19,8 @@ rex.bind("alt+cmd+e", "pane.balance")
 
 -- Ghostty sent ESC+CR on shift+enter (newline in Claude Code and friends)
 rex.bind("shift+enter", "pane.send_key", { key = "alt+enter" })
+
+-- Resume rules are read by each server (this file is stowed on yvr/yyz too).
+-- A Claude session that Rex resumes after a restart comes back with permission
+-- checks, even if it was started with --dangerously-skip-permissions.
+rex.set("resume.trust.claude.flags.--dangerously-skip-permissions", "drop")
