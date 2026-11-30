@@ -73,6 +73,19 @@ set_ terminal.keyboard.option sends_alt
 set_ terminal.shell.command /opt/homebrew/bin/zsh
 set_ developer.experimental.quick_terminal true
 
+# Program activity: Claude & friends report working/blocked/done/error.
+# Interrupt only for what needs me; working is a quiet tab dot.
+act() { "$rex" do "client.setting.$1" "${@:2}" >/dev/null && ok "$1 ${*:2}"; }
+set_ notifications.activity.tab_activity true
+set_ notifications.activity.system_notifications true
+set_ notifications.activity.dock_badge true
+set_ notifications.activity.sounds true
+set_ notifications.macos.terminal_notifications true
+act notifications.activity.status_blocked tabs=true notifications=true sound=true sound_name=attention dock_badge=true
+act notifications.activity.status_error   tabs=true notifications=true sound=true sound_name=error     dock_badge=true
+act notifications.activity.status_done    tabs=true notifications=true sound=false dock_badge=true
+act notifications.activity.status_working tabs=true notifications=false sound=false dock_badge=false
+
 # Theme: import the Ghostty theme once (import isn't idempotent — it adds a copy
 # every time), then select it by name.
 has_theme() {
