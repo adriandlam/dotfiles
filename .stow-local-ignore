@@ -25,6 +25,7 @@ _darcs
 setup.sh
 snapshot.sh
 macos-defaults.sh
+rex-settings.sh
 doctor.sh
 Brewfile
 Brewfile\.apps

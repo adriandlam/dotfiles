@@ -151,6 +151,7 @@ ok "pre-commit secret scan wired (core.hooksPath=.githooks)"
 # ── macOS defaults ────────────────────────────────────────────────────────
 if [[ "$OSTYPE" == "darwin"* ]]; then
     bash "$DOTFILES/macos-defaults.sh"
+    bash "$DOTFILES/rex-settings.sh"
 else
     # Linked as a whole dir so `systemctl --user enable` writes its .wants links
     # into the repo, which is how those got tracked in the first place
