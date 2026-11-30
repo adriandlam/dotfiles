@@ -18,12 +18,16 @@ input=$(cat)
   read -r name
   read -r rem
   read -r five
+  read -r model
+  read -r effort
 } <<EOF
 $(printf '%s' "$input" | jq -r '
   (.workspace.current_dir // .cwd // ""),
   (.session_name // ""),
   (.context_window.remaining_percentage | if . == null then "" else floor end),
-  (.rate_limits.five_hour.used_percentage | if . == null then "" else floor end)')
+  (.rate_limits.five_hour.used_percentage | if . == null then "" else floor end),
+  (.model.display_name // ""),
+  (.effort.level // "")')
 EOF
 
 # Pure prints the whole path with $HOME collapsed to ~, not just the basename.
@@ -59,5 +63,29 @@ if [ -n "$rem" ] && [ "$rem" -lt 40 ]; then
   out="${out} ${c}ctx ${rem}%${RESET}"
 fi
 [ -n "$five" ] && [ "$five" -gt 75 ] && out="${out} ${DIRTY_COLOR}5h ${five}%${RESET}"
+
+# Model tinted per family (base16 Eighties, same family as ALERT), effort as a
+# 5-slot gauge in that tint: low ▰▱▱▱▱ … max ▰▰▰▰▰.
+model=$(printf '%s' "$model" | tr '[:upper:]' '[:lower:]')
+case "$model" in
+  *opus*)   mc='\033[38;2;249;145;87m' ;;  # #f99157 orange
+  *sonnet*) mc='\033[38;2;102;204;204m' ;; # #66cccc cyan
+  *haiku*)  mc='\033[38;2;153;204;153m' ;; # #99cc99 green
+  *fable*)  mc='\033[38;2;204;153;204m' ;; # #cc99cc pink
+  *)        mc='' ;;
+esac
+case "$effort" in
+  low) n=1 ;; medium) n=2 ;; high) n=3 ;; xhigh) n=4 ;; max) n=5 ;; *) n=0 ;;
+esac
+gauge=''
+if [ "$n" -gt 0 ]; then
+  i=1; on=''; off=''
+  while [ $i -le 5 ]; do
+    if [ $i -le $n ]; then on="${on}▰"; else off="${off}▱"; fi
+    i=$((i + 1))
+  done
+  gauge=" ${mc}${on}${RESET}${MUTED}${off}${RESET}"
+fi
+[ -n "$model" ] && out="${out} ${mc}${model}${RESET}${gauge}"
 
 printf "%b\n" "$out"

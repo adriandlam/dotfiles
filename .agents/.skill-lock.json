@@ -336,6 +336,17 @@
       "skillFolderHash": "8e5f60d42bbb9c512e3e9cdc4a8cd4cce7dd2b37",
       "installedAt": "2026-11-06T23:47:45.124Z",
       "updatedAt": "2026-11-06T23:47:45.124Z"
+    },
+    "design-taste-frontend": {
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Leonxlnx/taste-skill.git",
+      "commit": "6c0b5c78f5d31776e2210305abaa210cdc0030bf",
+      "skillPath": "skills/taste-skill/SKILL.md",
+      "skillFolderHash": "90f92ba7a3ce514cf85a2809583712dbd14106ea",
+      "pluginName": "taste-skill",
+      "installedAt": "2026-11-23T02:43:27.714Z",
+      "updatedAt": "2026-11-23T02:43:27.714Z"
     }
   },
   "dismissed": {
