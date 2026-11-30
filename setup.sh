@@ -136,6 +136,20 @@ link_config .codex/keybindings.json                 .codex/keybindings.json
 link_config .codex/rules/default.rules              .codex/rules/default.rules
 link_config .ssh/config                             .ssh/config
 
+# Host entries (tailnet IPs, users) stay out of this public repo: .ssh/config
+# Includes config.local, which lives in 1Password as a document.
+ssh_local="$HOME/.ssh/config.local"
+if [[ "$OSTYPE" != "darwin"* ]]; then
+    info "~/.ssh/config.local not restored (Mac-only host entries)"
+elif [ -e "$ssh_local" ]; then
+    info "kept ~/.ssh/config.local (already present)"
+elif op document get "ssh config.local" --vault Personal --out-file "$ssh_local" >/dev/null 2>&1; then
+    chmod 600 "$ssh_local"
+    ok "restored ~/.ssh/config.local from 1Password"
+else
+    skip "~/.ssh/config.local missing — sign in to op, then rerun setup.sh"
+fi
+
 # ── Tooling ───────────────────────────────────────────────────────────────
 head_ "Tooling"
 
