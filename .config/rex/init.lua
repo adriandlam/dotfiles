@@ -25,22 +25,41 @@ rex.bind("shift+enter", "pane.send_key", { key = "alt+enter" })
 -- checks, even if it was started with --dangerously-skip-permissions.
 rex.set("resume.trust.claude.flags.--dangerously-skip-permissions", "drop")
 
+local shell = "com.superlogical.terminal.shell"
+
+-- Opens a tab from a layout, focuses its first pane, and brings it to the front.
+-- The app doesn't follow the server's active tab, so the client is asked too.
+local function open_tab(ctx, layout)
+  local w, err = rex.session.new_window{ layout = layout }
+  if not w then error(err, 0) end
+  rex.session.focus_block{ block_id = w.block_ids[1] }
+  if ctx.client_id then
+    rex.client.queue("session.select", { session_id = ctx.session_id, window_id = w.window_id })
+  end
+  return w
+end
+
 -- Project picker on cmd+p: lists ~/GitHub, opens a tab in the chosen repo.
 -- Takes cmd+p from Go to Anything, which stays in the command palette.
+-- `rex do open_project dir=PATH` skips the picker.
 rex.action{
   name = "open_project", title = "Open Project…",
-  run = function(ctx)
-    local root = os.getenv("HOME") .. "/GitHub"
-    local r = rex.exec({ "ls", root })
-    if not r or not r.ok then return end
-    local items = {}
-    for name in r.stdout:gmatch("[^\n]+") do
-      items[#items + 1] = { id = root .. "/" .. name, title = name, icon = "folder" }
+  args = { dir = "string?" },
+  run = function(ctx, args)
+    local dir = args.dir
+    if not dir then
+      local root = os.getenv("HOME") .. "/GitHub"
+      local r = rex.exec({ "ls", root })
+      if not r or not r.ok then return end
+      local items = {}
+      for name in r.stdout:gmatch("[^\n]+") do
+        items[#items + 1] = { id = root .. "/" .. name, title = name, icon = "folder" }
+      end
+      dir = rex.ui.pick{ title = "Open project", items = items }
+      if not dir then return end
     end
-    local dir = rex.ui.pick{ title = "Open project", items = items }
-    if not dir then return end
-    rex.session.new_window{ layout = rex.layout.block{
-      flavor = "com.superlogical.terminal.shell", options = { cwd = dir } } }
+    local w = open_tab(ctx, rex.layout.block{ flavor = shell, options = { cwd = dir } })
+    return { window_id = w.window_id, cwd = dir }
   end,
 }
 rex.bind("cmd+p", "open_project")
@@ -59,32 +78,10 @@ rex.action{
       cwd = p and p.foreground and p.foreground.cwd
     end
     cwd = cwd or os.getenv("HOME")
-    local shell = "com.superlogical.terminal.shell"
-    local w, err = rex.session.new_window{
-      layout = rex.layout.horizontal(0.5,
-        rex.layout.block{ flavor = shell, options = { cwd = cwd, initial_input = "claude\r" } },
-        rex.layout.block{ flavor = shell, options = { cwd = cwd } }),
-    }
-    if not w then error(err, 0) end
-    rex.session.focus_block{ block_id = w.block_ids[1] }
-    if ctx.client_id then
-      rex.client.queue("session.select", { session_id = ctx.session_id, window_id = w.window_id })
-    end
+    local w = open_tab(ctx, rex.layout.horizontal(0.5,
+      rex.layout.block{ flavor = shell, options = { cwd = cwd, initial_input = "claude\r" } },
+      rex.layout.block{ flavor = shell, options = { cwd = cwd } }))
     return { window_id = w.window_id, cwd = cwd }
   end,
 }
 rex.bind("cmd+t", "agent_tab")
-
--- Sidecar from github.com/evgeny-golubev/rex-extensions, cloned
--- (not stowed) to ~/.config/rex/extensions. macOS only, so hosts without the
--- clone skip it, and pcall keeps a broken extension from failing this whole
--- file (which would also switch off the resume rule above).
-local ext = os.getenv("HOME") .. "/.config/rex/extensions/"
-for _, name in ipairs({ "rex-sidecar" }) do
-  local f = io.open(ext .. name .. "/init.lua")
-  if f then
-    f:close()
-    local ok, err = pcall(dofile, ext .. name .. "/init.lua")
-    if not ok then rex.log("error", name .. ": " .. tostring(err)) end
-  end
-end
