@@ -45,12 +45,12 @@ rex.action{
 }
 rex.bind("cmd+p", "open_project")
 
--- Sidecar + crab pond from github.com/evgeny-golubev/rex-extensions, cloned
+-- Sidecar from github.com/evgeny-golubev/rex-extensions, cloned
 -- (not stowed) to ~/.config/rex/extensions. macOS only, so hosts without the
 -- clone skip it, and pcall keeps a broken extension from failing this whole
 -- file (which would also switch off the resume rule above).
 local ext = os.getenv("HOME") .. "/.config/rex/extensions/"
-for _, name in ipairs({ "rex-sidecar", "rex-crab-pond" }) do
+for _, name in ipairs({ "rex-sidecar" }) do
   local f = io.open(ext .. name .. "/init.lua")
   if f then
     f:close()
