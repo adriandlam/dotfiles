@@ -45,6 +45,36 @@ rex.action{
 }
 rex.bind("cmd+p", "open_project")
 
+-- cmd+t: new tab split down the middle, claude left and a shell right, both in
+-- the directory of the focused pane's foreground program. claude is typed into
+-- a shell rather than run as the pane's program, so quitting it leaves a prompt.
+-- Takes cmd+t from the app's plain New Tab, which stays in the command palette.
+rex.action{
+  name = "agent_tab", title = "New Agent Tab",
+  run = function(ctx)
+    local terminal = "com.superlogical.terminal"
+    local cwd
+    if ctx.block_id then
+      local p = rex.block.call(terminal, "process", { block_id = ctx.block_id })
+      cwd = p and p.foreground and p.foreground.cwd
+    end
+    cwd = cwd or os.getenv("HOME")
+    local shell = "com.superlogical.terminal.shell"
+    local w, err = rex.session.new_window{
+      layout = rex.layout.horizontal(0.5,
+        rex.layout.block{ flavor = shell, options = { cwd = cwd, initial_input = "claude\r" } },
+        rex.layout.block{ flavor = shell, options = { cwd = cwd } }),
+    }
+    if not w then error(err, 0) end
+    rex.session.focus_block{ block_id = w.block_ids[1] }
+    if ctx.client_id then
+      rex.client.queue("session.select", { session_id = ctx.session_id, window_id = w.window_id })
+    end
+    return { window_id = w.window_id, cwd = cwd }
+  end,
+}
+rex.bind("cmd+t", "agent_tab")
+
 -- Sidecar from github.com/evgeny-golubev/rex-extensions, cloned
 -- (not stowed) to ~/.config/rex/extensions. macOS only, so hosts without the
 -- clone skip it, and pcall keeps a broken extension from failing this whole
