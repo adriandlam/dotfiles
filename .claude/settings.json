@@ -324,7 +324,7 @@
   "autoCompactEnabled": true,
   "showTurnDuration": true,
   "terminalProgressBarEnabled": false,
-  "remoteControlAtStartup": false,
+  "remoteControlAtStartup": true,
   "inputNeededNotifEnabled": true,
   "agentPushNotifEnabled": true,
   "autoMode": {
