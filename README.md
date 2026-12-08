@@ -31,7 +31,7 @@ Two things it deliberately does not do, because they need you:
 | `.config/ghostty`, `.config/bat`, `.config/eza`, `.config/lazygit`, `.config/atuin` | Terminal and CLI tooling |
 | `.claude`, `.codex`, `.agents` | AI agent config (settings and manifests only — no state, no credentials) |
 | `.config/zed` | Zed settings and keymap |
-| `.config/omniwm` | OmniWM tiling window manager: niri layout, window keys on ⌃⌥ (⌃⌥⇧ to move), workspace bar at the bottom. Keep its System Hyper Trigger off Caps Lock — that remaps Caps Lock through `hidutil`, overwriting Caps → Escape below, and quitting OmniWM clears it instead of restoring it. |
+| `.config/omniwm` | OmniWM tiling window manager: niri layout, window keys on ⌃⌥ (⌃⌥⇧ to move), full-width bar over the menu bar (`shell/shell.luau`; macOS auto-hides its own while OmniWM runs). Settings live in `settings.luau` since 0.9. Keep its System Hyper Trigger off Caps Lock — that remaps Caps Lock through `hidutil`, overwriting Caps → Escape below, and quitting OmniWM clears it instead of restoring it. |
 | `.ssh/config` | SSH config only — points at the 1Password agent. No keys, ever. |
 | `Brewfile` | Every package, cask, tap and global npm/cargo/go install |
 | `Brewfile.apps` | Self-updating apps, installed only when absent. Separate because `brew bundle dump` rewrites `Brewfile` and would drop them. |

@@ -39,6 +39,20 @@ set_ interface.appearance.glass true
 set_ interface.appearance.tint true
 set_ interface.animation.style snappy
 
+# Window see-through (Ghostty: background-image). Rex has no background image,
+# so the desktop wallpaper (~/Pictures/wallpaper.jpg, the photo Ghostty's baked
+# image came from) shows through instead, graded like that bake: ~45% of it
+# shows (bake mixed 57% toward bg), soft blur, 60% saturation, 85% brightness.
+# No dither: that needs a shader, and Rex only has cursor shaders.
+# No client.setting.* action exists for these (Settings › Appearance ›
+# Advanced customization), so they're plain prefs. Same values every run.
+defaults write com.superlogical.rex Workspace.usesAdvancedCustomization -bool true
+defaults write com.superlogical.rex Workspace.windowTransparencyPercent -int 45
+defaults write com.superlogical.rex Workspace.windowBlurPercent -int 40
+defaults write com.superlogical.rex Workspace.windowSaturationPercent -int 60
+defaults write com.superlogical.rex Workspace.windowBrightnessPercent -int 85
+ok "window transparency 45, blur 40, saturation 60, brightness 85"
+
 # Toolbar and tabs
 set_ interface.toolbar.layout above
 set_ interface.toolbar.auto_hide_toolbar always_show
