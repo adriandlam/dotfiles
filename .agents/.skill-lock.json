@@ -1,354 +1,4 @@
 {
-  "version": 3,
-  "skills": {
-    "agent-browser": {
-      "source": "vercel-labs/agent-browser",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/agent-browser.git",
-      "skillPath": "skills/agent-browser/SKILL.md",
-      "skillFolderHash": "534183ba408692754ff5470166200d672209e96c",
-      "installedAt": "2026-02-11T19:03:08.418Z",
-      "updatedAt": "2026-02-11T19:03:08.418Z"
-    },
-    "find-skills": {
-      "source": "vercel-labs/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "skillPath": "skills/find-skills/SKILL.md",
-      "skillFolderHash": "c2f31172b6f256272305a5e6e7228b258446899f",
-      "installedAt": "2026-02-11T19:03:12.018Z",
-      "updatedAt": "2026-02-11T19:03:12.018Z"
-    },
-    "next-best-practices": {
-      "source": "vercel-labs/next-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/next-skills.git",
-      "skillPath": "skills/next-best-practices/SKILL.md",
-      "skillFolderHash": "ad17eb27952b39a6ab0061bd50e8a2213b63a3ec",
-      "installedAt": "2026-02-11T19:03:59.141Z",
-      "updatedAt": "2026-02-11T19:03:59.141Z"
-    },
-    "mcp-builder": {
-      "source": "anthropics/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/anthropics/skills.git",
-      "skillPath": "skills/mcp-builder/SKILL.md",
-      "skillFolderHash": "9173e2c2107aac82d4ca6c726d71e89d11760470",
-      "installedAt": "2026-02-11T19:04:07.534Z",
-      "updatedAt": "2026-02-11T19:04:07.534Z"
-    },
-    "pdf": {
-      "source": "anthropics/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/anthropics/skills.git",
-      "skillPath": "skills/pdf/SKILL.md",
-      "skillFolderHash": "6369f4649de69bd6857c9bc3b058a77206009238",
-      "pluginName": "document-skills",
-      "installedAt": "2026-03-01T03:34:16.197Z",
-      "updatedAt": "2026-03-01T03:34:16.197Z"
-    },
-    "vercel-react-best-practices": {
-      "source": "vercel-labs/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
-      "skillPath": "skills/react-best-practices/SKILL.md",
-      "skillFolderHash": "343db72180d05814949fef7d46be96b5c6ee86b3",
-      "installedAt": "2026-07-05T04:40:28.706Z",
-      "updatedAt": "2026-07-05T04:40:28.706Z"
-    },
-    "vercel-react-view-transitions": {
-      "source": "vercel-labs/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
-      "skillPath": "skills/react-view-transitions/SKILL.md",
-      "skillFolderHash": "4d46c637057aae90b9ec5280190c25dc0d90ec28",
-      "installedAt": "2026-07-05T04:40:28.707Z",
-      "updatedAt": "2026-07-05T04:40:28.707Z"
-    },
-    "web-design-guidelines": {
-      "source": "vercel-labs/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
-      "skillPath": "skills/web-design-guidelines/SKILL.md",
-      "skillFolderHash": "3116f3e62dbd02b44a598b1aa690d2a8938e8f89",
-      "installedAt": "2026-07-05T04:40:28.707Z",
-      "updatedAt": "2026-07-05T04:40:28.707Z"
-    },
-    "emil-design-eng": {
-      "source": "vercel-labs/open-agents",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/open-agents.git",
-      "skillPath": ".agents/skills/emil-design-eng/SKILL.md",
-      "skillFolderHash": "b190adb351c745305c5462b7e6b49d402edf99c0",
-      "installedAt": "2026-07-05T04:45:19.198Z",
-      "updatedAt": "2026-07-05T04:45:19.198Z"
-    },
-    "web-animation-design": {
-      "source": "vercel-labs/open-agents",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/open-agents.git",
-      "skillPath": ".agents/skills/web-animation-design/SKILL.md",
-      "skillFolderHash": "22563ae21af6e63ab954e178703f74fb709eb68c",
-      "installedAt": "2026-07-05T04:45:19.199Z",
-      "updatedAt": "2026-07-05T04:45:19.199Z"
-    },
-    "neon": {
-      "source": "neondatabase/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/neondatabase/agent-skills.git",
-      "skillPath": "skills/neon/SKILL.md",
-      "skillFolderHash": "85ebc8a290ccba871c22b4809ae5c63884ace382",
-      "installedAt": "2026-10-23T01:07:12.692Z",
-      "updatedAt": "2026-10-23T01:07:12.692Z"
-    },
-    "neon-ai-gateway": {
-      "source": "neondatabase/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/neondatabase/agent-skills.git",
-      "skillPath": "skills/neon-ai-gateway/SKILL.md",
-      "skillFolderHash": "cca504a2ed82519177b8b678776d8c285a9155dd",
-      "installedAt": "2026-10-23T01:07:12.695Z",
-      "updatedAt": "2026-10-23T01:07:12.695Z"
-    },
-    "neon-auth": {
-      "source": "neondatabase/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/neondatabase/agent-skills.git",
-      "skillPath": "skills/neon-auth/SKILL.md",
-      "skillFolderHash": "986de8b16fa1760afb8545da01914af9bcddc7df",
-      "installedAt": "2026-10-23T01:07:12.695Z",
-      "updatedAt": "2026-10-23T01:07:12.695Z"
-    },
-    "neon-functions": {
-      "source": "neondatabase/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/neondatabase/agent-skills.git",
-      "skillPath": "skills/neon-functions/SKILL.md",
-      "skillFolderHash": "6d8b28ebfb4abe6589869ee4dbdd34adf7a00937",
-      "installedAt": "2026-10-23T01:07:12.696Z",
-      "updatedAt": "2026-10-23T01:07:12.696Z"
-    },
-    "neon-object-storage": {
-      "source": "neondatabase/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/neondatabase/agent-skills.git",
-      "skillPath": "skills/neon-object-storage/SKILL.md",
-      "skillFolderHash": "3f3c8b5f33bdc63bc41d4f76662143ec27fcbd33",
-      "installedAt": "2026-10-23T01:07:12.696Z",
-      "updatedAt": "2026-10-23T01:07:12.696Z"
-    },
-    "neon-postgres": {
-      "source": "neondatabase/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/neondatabase/agent-skills.git",
-      "skillPath": "skills/neon-postgres/SKILL.md",
-      "skillFolderHash": "24a62f1b98b921769352ad508c38c81951751849",
-      "installedAt": "2026-10-23T01:07:12.697Z",
-      "updatedAt": "2026-10-23T01:07:12.697Z"
-    },
-    "neon-postgres-branches": {
-      "source": "neondatabase/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/neondatabase/agent-skills.git",
-      "skillPath": "skills/neon-postgres-branches/SKILL.md",
-      "skillFolderHash": "6c540149c6c83cbbf4de27b485029dade184f172",
-      "installedAt": "2026-10-23T01:07:12.697Z",
-      "updatedAt": "2026-10-23T01:07:12.697Z"
-    },
-    "neon-postgres-egress-optimizer": {
-      "source": "neondatabase/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/neondatabase/agent-skills.git",
-      "skillPath": "skills/neon-postgres-egress-optimizer/SKILL.md",
-      "skillFolderHash": "6773718906e72b8fb2e51c9642b418510e02aa5b",
-      "installedAt": "2026-10-23T01:07:12.698Z",
-      "updatedAt": "2026-10-23T01:07:12.698Z"
-    },
-    "neon-realtime": {
-      "source": "neondatabase/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/neondatabase/agent-skills.git",
-      "skillPath": "skills/neon-realtime/SKILL.md",
-      "skillFolderHash": "bfa7f26e29042d74e1aa4aaa81e8c1613cc5937a",
-      "installedAt": "2026-10-23T01:07:12.698Z",
-      "updatedAt": "2026-10-23T01:07:12.698Z"
-    },
-    "pr-writing": {
-      "source": "hugorcd.com",
-      "sourceType": "well-known",
-      "sourceUrl": "https://hugorcd.com/.well-known/skills/pr-writing/SKILL.md",
-      "skillFolderHash": "",
-      "sourceBaseUrl": "https://hugorcd.com",
-      "wellKnownDigest": "sha256:e601463391c7b82e8e53045c5b812616db5521e61e2bf3b9c507fbaabc5e7f85",
-      "installedAt": "2026-11-05T05:18:58.539Z",
-      "updatedAt": "2026-11-05T05:18:58.539Z"
-    },
-    "swiftui-design-skill": {
-      "source": "wholiver/swiftui-design-skill",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/wholiver/swiftui-design-skill.git",
-      "skillPath": "SKILL.md",
-      "skillFolderHash": "2c82638ebd3c801d9d2d12b5f2d6c20495939995",
-      "installedAt": "2026-11-06T04:06:13.652Z",
-      "updatedAt": "2026-11-06T04:06:13.652Z"
-    },
-    "untangle-codebase": {
-      "source": "caldoai/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/caldoai/skills.git",
-      "skillPath": "skills/untangle-codebase/SKILL.md",
-      "skillFolderHash": "bf2f9fc0f8dcd62103862d30260007dfecd7ea35",
-      "pluginName": "untangle-codebase",
-      "installedAt": "2026-11-06T20:00:09.425Z",
-      "updatedAt": "2026-11-06T20:00:09.425Z"
-    },
-    "planetscale-autonomous-execution-mode": {
-      "source": "planetscale/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/planetscale/skills.git",
-      "skillPath": "planetscale-autonomous-execution-mode/SKILL.md",
-      "skillFolderHash": "c6151461e117c784bc53e92dd9b00ff8ea7b41d6",
-      "installedAt": "2026-11-06T23:47:45.113Z",
-      "updatedAt": "2026-11-06T23:47:45.113Z"
-    },
-    "planetscale-best-practices-matrix": {
-      "source": "planetscale/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/planetscale/skills.git",
-      "skillPath": "planetscale-best-practices-matrix/SKILL.md",
-      "skillFolderHash": "7e3b4eb331bedbcfaad828c329fcf6bed4d878d5",
-      "installedAt": "2026-11-06T23:47:45.115Z",
-      "updatedAt": "2026-11-06T23:47:45.115Z"
-    },
-    "planetscale-change-gates-and-approval-contract": {
-      "source": "planetscale/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/planetscale/skills.git",
-      "skillPath": "planetscale-change-gates-and-approval-contract/SKILL.md",
-      "skillFolderHash": "f22f7d768b7b8478af0d8c57ddfbc8333eb9d4a2",
-      "installedAt": "2026-11-06T23:47:45.116Z",
-      "updatedAt": "2026-11-06T23:47:45.116Z"
-    },
-    "planetscale-codebase-sqlcommenter-instrumentation": {
-      "source": "planetscale/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/planetscale/skills.git",
-      "skillPath": "planetscale-codebase-sqlcommenter-instrumentation/SKILL.md",
-      "skillFolderHash": "0046a1ffd2733c153a30198da205b2dfd490ee58",
-      "installedAt": "2026-11-06T23:47:45.117Z",
-      "updatedAt": "2026-11-06T23:47:45.117Z"
-    },
-    "planetscale-customer-report-template": {
-      "source": "planetscale/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/planetscale/skills.git",
-      "skillPath": "planetscale-customer-report-template/SKILL.md",
-      "skillFolderHash": "93a1ba19dac6f5a46c20fdb75bc39db90152ed73",
-      "installedAt": "2026-11-06T23:47:45.118Z",
-      "updatedAt": "2026-11-06T23:47:45.118Z"
-    },
-    "planetscale-mcp-agent-operating-model": {
-      "source": "planetscale/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/planetscale/skills.git",
-      "skillPath": "planetscale-mcp-agent-operating-model/SKILL.md",
-      "skillFolderHash": "0ae47a9d5391cf0a2a5ffa6bca572417f41fff65",
-      "installedAt": "2026-11-06T23:47:45.118Z",
-      "updatedAt": "2026-11-06T23:47:45.118Z"
-    },
-    "planetscale-postgres-safety-review": {
-      "source": "planetscale/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/planetscale/skills.git",
-      "skillPath": "planetscale-postgres-safety-review/SKILL.md",
-      "skillFolderHash": "6db2f495f9ae6b4f11c5f744be109247a5987d4d",
-      "installedAt": "2026-11-06T23:47:45.119Z",
-      "updatedAt": "2026-11-06T23:47:45.119Z"
-    },
-    "planetscale-pscale-cli-automation": {
-      "source": "planetscale/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/planetscale/skills.git",
-      "skillPath": "planetscale-pscale-cli-automation/SKILL.md",
-      "skillFolderHash": "be39f556686d6cc88b2cc5d2f927f21358e40d6a",
-      "installedAt": "2026-11-06T23:47:45.119Z",
-      "updatedAt": "2026-11-06T23:47:45.119Z"
-    },
-    "planetscale-query-insights-and-tags": {
-      "source": "planetscale/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/planetscale/skills.git",
-      "skillPath": "planetscale-query-insights-and-tags/SKILL.md",
-      "skillFolderHash": "11b72c5f50b99ac1e5e5e5ba3b34b0eadd747452",
-      "installedAt": "2026-11-06T23:47:45.120Z",
-      "updatedAt": "2026-11-06T23:47:45.120Z"
-    },
-    "planetscale-readonly-inventory": {
-      "source": "planetscale/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/planetscale/skills.git",
-      "skillPath": "planetscale-readonly-inventory/SKILL.md",
-      "skillFolderHash": "d1899f127989af23c8404cad61e01b3d6b3137a6",
-      "installedAt": "2026-11-06T23:47:45.120Z",
-      "updatedAt": "2026-11-06T23:47:45.120Z"
-    },
-    "planetscale-safe-orchestrator": {
-      "source": "planetscale/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/planetscale/skills.git",
-      "skillPath": "planetscale-safe-orchestrator/SKILL.md",
-      "skillFolderHash": "b49144894249003500a6e3c24cdf8389c5184ee0",
-      "installedAt": "2026-11-06T23:47:45.121Z",
-      "updatedAt": "2026-11-06T23:47:45.121Z"
-    },
-    "planetscale-schema-recommendations-agent-loop": {
-      "source": "planetscale/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/planetscale/skills.git",
-      "skillPath": "planetscale-schema-recommendations-agent-loop/SKILL.md",
-      "skillFolderHash": "7e96208791f659cd0bd8c587869057d313299082",
-      "installedAt": "2026-11-06T23:47:45.122Z",
-      "updatedAt": "2026-11-06T23:47:45.122Z"
-    },
-    "planetscale-traffic-control-recommendations": {
-      "source": "planetscale/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/planetscale/skills.git",
-      "skillPath": "planetscale-traffic-control-recommendations/SKILL.md",
-      "skillFolderHash": "b8f9319a9d13a0d643f4f7791e66c518a318ece9",
-      "installedAt": "2026-11-06T23:47:45.123Z",
-      "updatedAt": "2026-11-06T23:47:45.123Z"
-    },
-    "planetscale-vitess-safety-review": {
-      "source": "planetscale/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/planetscale/skills.git",
-      "skillPath": "planetscale-vitess-safety-review/SKILL.md",
-      "skillFolderHash": "af34dcb0468e438043a560f374b357f995ca04ad",
-      "installedAt": "2026-11-06T23:47:45.123Z",
-      "updatedAt": "2026-11-06T23:47:45.123Z"
-    },
-    "planetscale-webhook-automation-recommendations": {
-      "source": "planetscale/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/planetscale/skills.git",
-      "skillPath": "planetscale-webhook-automation-recommendations/SKILL.md",
-      "skillFolderHash": "8e5f60d42bbb9c512e3e9cdc4a8cd4cce7dd2b37",
-      "installedAt": "2026-11-06T23:47:45.124Z",
-      "updatedAt": "2026-11-06T23:47:45.124Z"
-    },
-    "design-taste-frontend": {
-      "source": "Leonxlnx/taste-skill",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/Leonxlnx/taste-skill.git",
-      "commit": "6c0b5c78f5d31776e2210305abaa210cdc0030bf",
-      "skillPath": "skills/taste-skill/SKILL.md",
-      "skillFolderHash": "90f92ba7a3ce514cf85a2809583712dbd14106ea",
-      "pluginName": "taste-skill",
-      "installedAt": "2026-11-23T02:43:27.714Z",
-      "updatedAt": "2026-11-23T02:43:27.714Z"
-    }
-  },
   "dismissed": {
     "findSkillsPrompt": true
   },
@@ -368,5 +18,365 @@
     "warp",
     "zed",
     "claude-code"
-  ]
+  ],
+  "skills": {
+    "agent-browser": {
+      "installedAt": "2026-02-11T19:03:08.418Z",
+      "skillFolderHash": "534183ba408692754ff5470166200d672209e96c",
+      "skillPath": "skills/agent-browser/SKILL.md",
+      "source": "vercel-labs/agent-browser",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/agent-browser.git",
+      "updatedAt": "2026-02-11T19:03:08.418Z"
+    },
+    "apple-design": {
+      "commit": "b3711d34cc79ef974126e78e19ee4b9a524cad2c",
+      "installedAt": "2026-12-10T01:45:53.844Z",
+      "skillFolderHash": "b3711d34cc79ef974126e78e19ee4b9a524cad2c",
+      "skillPath": "SKILL.md",
+      "source": "dickwu/apple-design-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/dickwu/apple-design-skill.git",
+      "updatedAt": "2026-12-10T01:45:53.844Z"
+    },
+    "design-taste-frontend": {
+      "commit": "6c0b5c78f5d31776e2210305abaa210cdc0030bf",
+      "installedAt": "2026-11-23T02:43:27.714Z",
+      "pluginName": "taste-skill",
+      "skillFolderHash": "90f92ba7a3ce514cf85a2809583712dbd14106ea",
+      "skillPath": "skills/taste-skill/SKILL.md",
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Leonxlnx/taste-skill.git",
+      "updatedAt": "2026-11-23T02:43:27.714Z"
+    },
+    "emil-design-eng": {
+      "installedAt": "2026-07-05T04:45:19.198Z",
+      "skillFolderHash": "b190adb351c745305c5462b7e6b49d402edf99c0",
+      "skillPath": ".agents/skills/emil-design-eng/SKILL.md",
+      "source": "vercel-labs/open-agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/open-agents.git",
+      "updatedAt": "2026-07-05T04:45:19.198Z"
+    },
+    "find-skills": {
+      "installedAt": "2026-02-11T19:03:12.018Z",
+      "skillFolderHash": "c2f31172b6f256272305a5e6e7228b258446899f",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "updatedAt": "2026-02-11T19:03:12.018Z"
+    },
+    "mcp-builder": {
+      "installedAt": "2026-02-11T19:04:07.534Z",
+      "skillFolderHash": "9173e2c2107aac82d4ca6c726d71e89d11760470",
+      "skillPath": "skills/mcp-builder/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/anthropics/skills.git",
+      "updatedAt": "2026-02-11T19:04:07.534Z"
+    },
+    "neon": {
+      "installedAt": "2026-10-23T01:07:12.692Z",
+      "skillFolderHash": "85ebc8a290ccba871c22b4809ae5c63884ace382",
+      "skillPath": "skills/neon/SKILL.md",
+      "source": "neondatabase/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/neondatabase/agent-skills.git",
+      "updatedAt": "2026-10-23T01:07:12.692Z"
+    },
+    "neon-ai-gateway": {
+      "installedAt": "2026-10-23T01:07:12.695Z",
+      "skillFolderHash": "cca504a2ed82519177b8b678776d8c285a9155dd",
+      "skillPath": "skills/neon-ai-gateway/SKILL.md",
+      "source": "neondatabase/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/neondatabase/agent-skills.git",
+      "updatedAt": "2026-10-23T01:07:12.695Z"
+    },
+    "neon-auth": {
+      "installedAt": "2026-10-23T01:07:12.695Z",
+      "skillFolderHash": "986de8b16fa1760afb8545da01914af9bcddc7df",
+      "skillPath": "skills/neon-auth/SKILL.md",
+      "source": "neondatabase/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/neondatabase/agent-skills.git",
+      "updatedAt": "2026-10-23T01:07:12.695Z"
+    },
+    "neon-functions": {
+      "installedAt": "2026-10-23T01:07:12.696Z",
+      "skillFolderHash": "6d8b28ebfb4abe6589869ee4dbdd34adf7a00937",
+      "skillPath": "skills/neon-functions/SKILL.md",
+      "source": "neondatabase/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/neondatabase/agent-skills.git",
+      "updatedAt": "2026-10-23T01:07:12.696Z"
+    },
+    "neon-object-storage": {
+      "installedAt": "2026-10-23T01:07:12.696Z",
+      "skillFolderHash": "3f3c8b5f33bdc63bc41d4f76662143ec27fcbd33",
+      "skillPath": "skills/neon-object-storage/SKILL.md",
+      "source": "neondatabase/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/neondatabase/agent-skills.git",
+      "updatedAt": "2026-10-23T01:07:12.696Z"
+    },
+    "neon-postgres": {
+      "installedAt": "2026-10-23T01:07:12.697Z",
+      "skillFolderHash": "24a62f1b98b921769352ad508c38c81951751849",
+      "skillPath": "skills/neon-postgres/SKILL.md",
+      "source": "neondatabase/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/neondatabase/agent-skills.git",
+      "updatedAt": "2026-10-23T01:07:12.697Z"
+    },
+    "neon-postgres-branches": {
+      "installedAt": "2026-10-23T01:07:12.697Z",
+      "skillFolderHash": "6c540149c6c83cbbf4de27b485029dade184f172",
+      "skillPath": "skills/neon-postgres-branches/SKILL.md",
+      "source": "neondatabase/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/neondatabase/agent-skills.git",
+      "updatedAt": "2026-10-23T01:07:12.697Z"
+    },
+    "neon-postgres-egress-optimizer": {
+      "installedAt": "2026-10-23T01:07:12.698Z",
+      "skillFolderHash": "6773718906e72b8fb2e51c9642b418510e02aa5b",
+      "skillPath": "skills/neon-postgres-egress-optimizer/SKILL.md",
+      "source": "neondatabase/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/neondatabase/agent-skills.git",
+      "updatedAt": "2026-10-23T01:07:12.698Z"
+    },
+    "neon-realtime": {
+      "installedAt": "2026-10-23T01:07:12.698Z",
+      "skillFolderHash": "bfa7f26e29042d74e1aa4aaa81e8c1613cc5937a",
+      "skillPath": "skills/neon-realtime/SKILL.md",
+      "source": "neondatabase/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/neondatabase/agent-skills.git",
+      "updatedAt": "2026-10-23T01:07:12.698Z"
+    },
+    "next-best-practices": {
+      "installedAt": "2026-02-11T19:03:59.141Z",
+      "skillFolderHash": "ad17eb27952b39a6ab0061bd50e8a2213b63a3ec",
+      "skillPath": "skills/next-best-practices/SKILL.md",
+      "source": "vercel-labs/next-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/next-skills.git",
+      "updatedAt": "2026-02-11T19:03:59.141Z"
+    },
+    "pdf": {
+      "installedAt": "2026-03-01T03:34:16.197Z",
+      "pluginName": "document-skills",
+      "skillFolderHash": "6369f4649de69bd6857c9bc3b058a77206009238",
+      "skillPath": "skills/pdf/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/anthropics/skills.git",
+      "updatedAt": "2026-03-01T03:34:16.197Z"
+    },
+    "planetscale-autonomous-execution-mode": {
+      "installedAt": "2026-11-06T23:47:45.113Z",
+      "skillFolderHash": "c6151461e117c784bc53e92dd9b00ff8ea7b41d6",
+      "skillPath": "planetscale-autonomous-execution-mode/SKILL.md",
+      "source": "planetscale/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/planetscale/skills.git",
+      "updatedAt": "2026-11-06T23:47:45.113Z"
+    },
+    "planetscale-best-practices-matrix": {
+      "installedAt": "2026-11-06T23:47:45.115Z",
+      "skillFolderHash": "7e3b4eb331bedbcfaad828c329fcf6bed4d878d5",
+      "skillPath": "planetscale-best-practices-matrix/SKILL.md",
+      "source": "planetscale/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/planetscale/skills.git",
+      "updatedAt": "2026-11-06T23:47:45.115Z"
+    },
+    "planetscale-change-gates-and-approval-contract": {
+      "installedAt": "2026-11-06T23:47:45.116Z",
+      "skillFolderHash": "f22f7d768b7b8478af0d8c57ddfbc8333eb9d4a2",
+      "skillPath": "planetscale-change-gates-and-approval-contract/SKILL.md",
+      "source": "planetscale/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/planetscale/skills.git",
+      "updatedAt": "2026-11-06T23:47:45.116Z"
+    },
+    "planetscale-codebase-sqlcommenter-instrumentation": {
+      "installedAt": "2026-11-06T23:47:45.117Z",
+      "skillFolderHash": "0046a1ffd2733c153a30198da205b2dfd490ee58",
+      "skillPath": "planetscale-codebase-sqlcommenter-instrumentation/SKILL.md",
+      "source": "planetscale/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/planetscale/skills.git",
+      "updatedAt": "2026-11-06T23:47:45.117Z"
+    },
+    "planetscale-customer-report-template": {
+      "installedAt": "2026-11-06T23:47:45.118Z",
+      "skillFolderHash": "93a1ba19dac6f5a46c20fdb75bc39db90152ed73",
+      "skillPath": "planetscale-customer-report-template/SKILL.md",
+      "source": "planetscale/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/planetscale/skills.git",
+      "updatedAt": "2026-11-06T23:47:45.118Z"
+    },
+    "planetscale-mcp-agent-operating-model": {
+      "installedAt": "2026-11-06T23:47:45.118Z",
+      "skillFolderHash": "0ae47a9d5391cf0a2a5ffa6bca572417f41fff65",
+      "skillPath": "planetscale-mcp-agent-operating-model/SKILL.md",
+      "source": "planetscale/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/planetscale/skills.git",
+      "updatedAt": "2026-11-06T23:47:45.118Z"
+    },
+    "planetscale-postgres-safety-review": {
+      "installedAt": "2026-11-06T23:47:45.119Z",
+      "skillFolderHash": "6db2f495f9ae6b4f11c5f744be109247a5987d4d",
+      "skillPath": "planetscale-postgres-safety-review/SKILL.md",
+      "source": "planetscale/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/planetscale/skills.git",
+      "updatedAt": "2026-11-06T23:47:45.119Z"
+    },
+    "planetscale-pscale-cli-automation": {
+      "installedAt": "2026-11-06T23:47:45.119Z",
+      "skillFolderHash": "be39f556686d6cc88b2cc5d2f927f21358e40d6a",
+      "skillPath": "planetscale-pscale-cli-automation/SKILL.md",
+      "source": "planetscale/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/planetscale/skills.git",
+      "updatedAt": "2026-11-06T23:47:45.119Z"
+    },
+    "planetscale-query-insights-and-tags": {
+      "installedAt": "2026-11-06T23:47:45.120Z",
+      "skillFolderHash": "11b72c5f50b99ac1e5e5e5ba3b34b0eadd747452",
+      "skillPath": "planetscale-query-insights-and-tags/SKILL.md",
+      "source": "planetscale/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/planetscale/skills.git",
+      "updatedAt": "2026-11-06T23:47:45.120Z"
+    },
+    "planetscale-readonly-inventory": {
+      "installedAt": "2026-11-06T23:47:45.120Z",
+      "skillFolderHash": "d1899f127989af23c8404cad61e01b3d6b3137a6",
+      "skillPath": "planetscale-readonly-inventory/SKILL.md",
+      "source": "planetscale/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/planetscale/skills.git",
+      "updatedAt": "2026-11-06T23:47:45.120Z"
+    },
+    "planetscale-safe-orchestrator": {
+      "installedAt": "2026-11-06T23:47:45.121Z",
+      "skillFolderHash": "b49144894249003500a6e3c24cdf8389c5184ee0",
+      "skillPath": "planetscale-safe-orchestrator/SKILL.md",
+      "source": "planetscale/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/planetscale/skills.git",
+      "updatedAt": "2026-11-06T23:47:45.121Z"
+    },
+    "planetscale-schema-recommendations-agent-loop": {
+      "installedAt": "2026-11-06T23:47:45.122Z",
+      "skillFolderHash": "7e96208791f659cd0bd8c587869057d313299082",
+      "skillPath": "planetscale-schema-recommendations-agent-loop/SKILL.md",
+      "source": "planetscale/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/planetscale/skills.git",
+      "updatedAt": "2026-11-06T23:47:45.122Z"
+    },
+    "planetscale-traffic-control-recommendations": {
+      "installedAt": "2026-11-06T23:47:45.123Z",
+      "skillFolderHash": "b8f9319a9d13a0d643f4f7791e66c518a318ece9",
+      "skillPath": "planetscale-traffic-control-recommendations/SKILL.md",
+      "source": "planetscale/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/planetscale/skills.git",
+      "updatedAt": "2026-11-06T23:47:45.123Z"
+    },
+    "planetscale-vitess-safety-review": {
+      "installedAt": "2026-11-06T23:47:45.123Z",
+      "skillFolderHash": "af34dcb0468e438043a560f374b357f995ca04ad",
+      "skillPath": "planetscale-vitess-safety-review/SKILL.md",
+      "source": "planetscale/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/planetscale/skills.git",
+      "updatedAt": "2026-11-06T23:47:45.123Z"
+    },
+    "planetscale-webhook-automation-recommendations": {
+      "installedAt": "2026-11-06T23:47:45.124Z",
+      "skillFolderHash": "8e5f60d42bbb9c512e3e9cdc4a8cd4cce7dd2b37",
+      "skillPath": "planetscale-webhook-automation-recommendations/SKILL.md",
+      "source": "planetscale/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/planetscale/skills.git",
+      "updatedAt": "2026-11-06T23:47:45.124Z"
+    },
+    "pr-writing": {
+      "installedAt": "2026-11-05T05:18:58.539Z",
+      "skillFolderHash": "",
+      "source": "hugorcd.com",
+      "sourceBaseUrl": "https://hugorcd.com",
+      "sourceType": "well-known",
+      "sourceUrl": "https://hugorcd.com/.well-known/skills/pr-writing/SKILL.md",
+      "updatedAt": "2026-11-05T05:18:58.539Z",
+      "wellKnownDigest": "sha256:e601463391c7b82e8e53045c5b812616db5521e61e2bf3b9c507fbaabc5e7f85"
+    },
+    "swiftui-design-skill": {
+      "installedAt": "2026-11-06T04:06:13.652Z",
+      "skillFolderHash": "2c82638ebd3c801d9d2d12b5f2d6c20495939995",
+      "skillPath": "SKILL.md",
+      "source": "wholiver/swiftui-design-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wholiver/swiftui-design-skill.git",
+      "updatedAt": "2026-11-06T04:06:13.652Z"
+    },
+    "untangle-codebase": {
+      "installedAt": "2026-11-06T20:00:09.425Z",
+      "pluginName": "untangle-codebase",
+      "skillFolderHash": "bf2f9fc0f8dcd62103862d30260007dfecd7ea35",
+      "skillPath": "skills/untangle-codebase/SKILL.md",
+      "source": "caldoai/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/caldoai/skills.git",
+      "updatedAt": "2026-11-06T20:00:09.425Z"
+    },
+    "vercel-react-best-practices": {
+      "installedAt": "2026-07-05T04:40:28.706Z",
+      "skillFolderHash": "343db72180d05814949fef7d46be96b5c6ee86b3",
+      "skillPath": "skills/react-best-practices/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
+      "updatedAt": "2026-07-05T04:40:28.706Z"
+    },
+    "vercel-react-view-transitions": {
+      "installedAt": "2026-07-05T04:40:28.707Z",
+      "skillFolderHash": "4d46c637057aae90b9ec5280190c25dc0d90ec28",
+      "skillPath": "skills/react-view-transitions/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
+      "updatedAt": "2026-07-05T04:40:28.707Z"
+    },
+    "web-animation-design": {
+      "installedAt": "2026-07-05T04:45:19.199Z",
+      "skillFolderHash": "22563ae21af6e63ab954e178703f74fb709eb68c",
+      "skillPath": ".agents/skills/web-animation-design/SKILL.md",
+      "source": "vercel-labs/open-agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/open-agents.git",
+      "updatedAt": "2026-07-05T04:45:19.199Z"
+    },
+    "web-design-guidelines": {
+      "installedAt": "2026-07-05T04:40:28.707Z",
+      "skillFolderHash": "3116f3e62dbd02b44a598b1aa690d2a8938e8f89",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
+      "updatedAt": "2026-07-05T04:40:28.707Z"
+    }
+  },
+  "version": 3
 }

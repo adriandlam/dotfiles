@@ -3,7 +3,7 @@
 
 rex.bind("shift+cmd+r", "client.config.reload")
 
--- Focus: ctrl+cmd+hjkl (cmd+h is macOS Hide; cmd+k is the tab picker below)
+-- Focus: ctrl+cmd+hjkl (cmd+h is macOS Hide; cmd+k is Go to Anything below)
 rex.bind("ctrl+cmd+h", "pane.focus", { direction = "left" })
 rex.bind("ctrl+cmd+j", "pane.focus", { direction = "down" })
 rex.bind("ctrl+cmd+k", "pane.focus", { direction = "up" })
@@ -109,28 +109,6 @@ if f then
   else rex.log("error", "rex-tabs: " .. tostring(err)) end
 end
 
--- cmd+k: every tab in every session on this server, as "tab · session".
+-- cmd+k: Go to Anything (sessions, tabs, blocks, activity).
 -- Takes cmd+k from Change Session…, which stays in the command palette.
--- Other hosts' (yvr/yyz) tabs aren't listed: rex.call only reaches this server.
-rex.action{
-  name = "pick_tab", title = "Go to Tab…",
-  run = function(ctx)
-    local items = {}
-    for _, s in ipairs(rex.call("session.list", {}).sessions) do
-      -- session.attach returns the view. Never session.detach here: it detached
-      -- the app from every session, and each tab then failed with "stream is
-      -- not attached to session" (409) once the app reconnected.
-      local a = rex.call("session.attach", { session_id = s.session_id })
-      for i, w in ipairs(a and a.view.windows or {}) do
-        local name = (w.label ~= nil and w.label ~= "") and w.label or ("Tab " .. i)
-        items[#items + 1] = { id = s.session_id .. "|" .. w.window_id,
-          title = name .. "  ·  " .. s.label, icon = "terminal" }
-      end
-    end
-    local pick = rex.ui.pick{ title = "Go to tab", items = items }
-    if not pick then return end
-    local sid, wid = pick:match("^(.-)|(.*)$")
-    show(ctx, sid, wid)
-  end,
-}
-rex.bind("cmd+k", "pick_tab")
+rex.bind("cmd+k", "pane.go_to")
